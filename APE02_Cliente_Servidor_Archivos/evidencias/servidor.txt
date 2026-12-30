@@ -1,0 +1,4 @@
+[21:00:05] Servidor activo (mayusculas). Ya respondidos: 0. Ctrl+C para salir.
+[21:00:07] ariel: 'hola servidor' -> 'HOLA SERVIDOR'
+[21:00:08] ariel: 'sistemas distribuidos' -> 'SISTEMAS DISTRIBUIDOS'
+[21:00:09] ariel: 'comunicación por archivos' -> 'COMUNICACIÓN POR ARCHIVOS'

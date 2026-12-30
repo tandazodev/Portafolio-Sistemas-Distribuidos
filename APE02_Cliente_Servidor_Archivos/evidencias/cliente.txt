@@ -1,0 +1,6 @@
+[ariel] enviado (c82d0a84): hola servidor
+[ariel] respuesta (c82d0a84): HOLA SERVIDOR
+[ariel] enviado (73768a37): sistemas distribuidos
+[ariel] respuesta (73768a37): SISTEMAS DISTRIBUIDOS
+[ariel] enviado (0a9f1683): comunicación por archivos
+[ariel] respuesta (0a9f1683): COMUNICACIÓN POR ARCHIVOS

@@ -1,0 +1,68 @@
+1) Servidor apagado: el cliente no recibe respuesta
+[A] enviado (cb4e5371): mensaje en espera
+[A] sin respuesta en 1 s. ¿Esta activo el servidor? El mensaje queda en el archivo y se procesara cuando arranque.
+
+2) Arranca el servidor: procesa el pendiente y atiende 3 mensajes
+[A] enviado (e63c6d47): hola mundo
+[20:53:51] Servidor activo (mayusculas). Ya respondidos: 0. Ctrl+C para salir.
+[20:53:51] A: 'mensaje en espera' -> 'MENSAJE EN ESPERA'
+[20:53:51] A: 'hola mundo' -> 'HOLA MUNDO'
+[A] respuesta (e63c6d47): HOLA MUNDO
+[A] enviado (af17159b): sistemas distribuidos
+[20:53:51] A: 'sistemas distribuidos' -> 'SISTEMAS DISTRIBUIDOS'
+[A] respuesta (af17159b): SISTEMAS DISTRIBUIDOS
+[A] enviado (d5c7ff8c): canción ñandú
+[20:53:52] A: 'canción ñandú' -> 'CANCIÓN ÑANDÚ'
+[A] respuesta (d5c7ff8c): CANCIÓN ÑANDÚ
+
+3) Tres clientes a la vez, 5 mensajes cada uno
+[B] enviado (b47fcc40): B numero 0
+[C] enviado (4e94705a): C numero 0
+[D] enviado (851d7e13): D numero 0
+[20:53:52] B: 'B numero 0' -> 'B NUMERO 0'
+[20:53:52] C: 'C numero 0' -> 'C NUMERO 0'
+[20:53:52] D: 'D numero 0' -> 'D NUMERO 0'
+[C] respuesta (4e94705a): C NUMERO 0
+[B] respuesta (b47fcc40): B NUMERO 0
+[B] enviado (0ef20e11): B numero 1
+[D] respuesta (851d7e13): D NUMERO 0
+[D] enviado (9f210ca2): D numero 1
+[20:53:52] B: 'B numero 1' -> 'B NUMERO 1'
+[20:53:52] D: 'D numero 1' -> 'D NUMERO 1'
+[C] enviado (54ef8718): C numero 1
+[B] respuesta (0ef20e11): B NUMERO 1
+[B] enviado (5fc95b96): B numero 2
+[D] respuesta (9f210ca2): D NUMERO 1
+[D] enviado (e03a7c26): D numero 2
+[20:53:52] C: 'C numero 1' -> 'C NUMERO 1'
+[20:53:52] B: 'B numero 2' -> 'B NUMERO 2'
+[20:53:52] D: 'D numero 2' -> 'D NUMERO 2'
+[C] respuesta (54ef8718): C NUMERO 1
+[C] enviado (d8e8dbcf): C numero 2
+[B] respuesta (5fc95b96): B NUMERO 2
+[B] enviado (1d7a96bb): B numero 3
+[D] respuesta (e03a7c26): D NUMERO 2
+[D] enviado (0213a33d): D numero 3
+[20:53:53] C: 'C numero 2' -> 'C NUMERO 2'
+[20:53:53] B: 'B numero 3' -> 'B NUMERO 3'
+[20:53:53] D: 'D numero 3' -> 'D NUMERO 3'
+[C] respuesta (d8e8dbcf): C NUMERO 2
+[C] enviado (10a47590): C numero 3
+[B] respuesta (1d7a96bb): B NUMERO 3
+[B] enviado (6dab5d26): B numero 4
+[D] respuesta (0213a33d): D NUMERO 3
+[D] enviado (f1d01268): D numero 4
+[20:53:53] C: 'C numero 3' -> 'C NUMERO 3'
+[20:53:53] B: 'B numero 4' -> 'B NUMERO 4'
+[20:53:53] D: 'D numero 4' -> 'D NUMERO 4'
+[C] respuesta (10a47590): C NUMERO 3
+[C] enviado (9935962e): C numero 4
+[B] respuesta (6dab5d26): B NUMERO 4
+[D] respuesta (f1d01268): D NUMERO 4
+[20:53:53] C: 'C numero 4' -> 'C NUMERO 4'
+[C] respuesta (9935962e): C NUMERO 4
+
+4) Reinicio del servidor: no reprocesa
+[20:53:53] Servidor activo (mayusculas). Ya respondidos: 19. Ctrl+C para salir.
+
+CORRECTO: 19 mensajes, 1 respuesta para cada uno, sin duplicados.

@@ -1,0 +1,3 @@
+{"id": "c82d0a84", "cliente": "ariel", "mensaje": "hola servidor"}
+{"id": "73768a37", "cliente": "ariel", "mensaje": "sistemas distribuidos"}
+{"id": "0a9f1683", "cliente": "ariel", "mensaje": "comunicación por archivos"}
