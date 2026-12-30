@@ -1,0 +1,18 @@
+[+ 0.708 s] [Anillo] NODO 0 ENTRANDO a la Sección Crítica...
+[+ 2.067 s] [Anillo] NODO 0 SALIENDO de la Sección Crítica.
+[+ 2.067 s] [Anillo] Nodo 0 pasa Token a Nodo 1
+[+ 2.069 s] [Anillo] NODO 1 ENTRANDO a la Sección Crítica...
+[+ 3.184 s] [Anillo] NODO 1 SALIENDO de la Sección Crítica.
+[+ 3.184 s] [Anillo] Nodo 1 pasa Token a Nodo 2
+[+ 3.186 s] [Anillo] Nodo 2 recibe el Token y no necesita la SC
+[+ 3.186 s] [Anillo] Nodo 2 pasa Token a Nodo 0
+[+ 3.188 s] [Anillo] Nodo 0 recibe el Token y no necesita la SC
+[+ 3.188 s] [Anillo] Nodo 0 pasa Token a Nodo 1
+[+ 3.188 s] [Anillo] NODO 1 ENTRANDO a la Sección Crítica...
+[+ 4.244 s] [Anillo] NODO 1 SALIENDO de la Sección Crítica.
+[+ 4.244 s] [Anillo] Nodo 1 pasa Token a Nodo 2
+[+ 4.245 s] [Anillo] NODO 2 ENTRANDO a la Sección Crítica...
+[+ 5.257 s] [Anillo] NODO 2 SALIENDO de la Sección Crítica.
+[+ 5.257 s] [Anillo] Nodo 2 pasa Token a Nodo 0
+
+--- Anillo de Token: 4 entradas a la SC, 6 mensajes (1.50 por entrada), violaciones de exclusion mutua: 0

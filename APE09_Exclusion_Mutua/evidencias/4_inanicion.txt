@@ -1,0 +1,29 @@
+[t=  0.8s] Nodo 0 ENTRA a SC (esperó  0.0s por el token) ronda 1
+[t=  3.8s] Nodo 0 SALE de SC
+[t=  3.8s] Nodo 1 ENTRA a SC (esperó  3.2s por el token) ronda 1
+[t=  4.3s] Nodo 1 SALE de SC
+[t=  4.3s] Nodo 2 ENTRA a SC (esperó  3.5s por el token) ronda 1
+[t=  4.8s] Nodo 2 SALE de SC
+[t=  4.8s] Nodo 0 ENTRA a SC (esperó  1.0s por el token) ronda 2
+[t=  7.8s] Nodo 0 SALE de SC
+[t=  7.8s] Nodo 1 ENTRA a SC (esperó  3.5s por el token) ronda 2
+[t=  8.3s] Nodo 1 SALE de SC
+[t=  8.3s] Nodo 2 ENTRA a SC (esperó  3.5s por el token) ronda 2
+[t=  8.8s] Nodo 2 SALE de SC
+[t=  8.8s] Nodo 0 ENTRA a SC (esperó  1.0s por el token) ronda 3
+[t= 11.8s] Nodo 0 SALE de SC
+[t= 11.8s] Nodo 1 ENTRA a SC (esperó  3.5s por el token) ronda 3
+[t= 12.3s] Nodo 1 SALE de SC
+[t= 12.3s] Nodo 2 ENTRA a SC (esperó  3.5s por el token) ronda 3
+[t= 12.8s] Nodo 2 SALE de SC
+[t= 12.8s] Nodo 0 ENTRA a SC (esperó  1.0s por el token) ronda 4
+[t= 15.8s] Nodo 0 SALE de SC
+[t= 15.8s] Nodo 1 ENTRA a SC (esperó  3.5s por el token) ronda 4
+[t= 16.3s] Nodo 1 SALE de SC
+[t= 16.3s] Nodo 2 ENTRA a SC (esperó  3.5s por el token) ronda 4
+[t= 16.8s] Nodo 2 SALE de SC
+
+Nodo  Entradas  Espera máxima desde la 2.ª ronda (s)
+   0         4     1.0  (voraz)
+   1         4     3.5
+   2         4     3.5

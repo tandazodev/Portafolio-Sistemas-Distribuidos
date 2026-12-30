@@ -1,0 +1,22 @@
+[+ 1.861 s] [R&A] Nodo 2 solicita SC (Tiempo lógico: 1)
+[+ 1.865 s] [R&A] NODO 2 ENTRANDO a la Sección Crítica...
+[+ 1.986 s] [R&A] Nodo 0 solicita SC (Tiempo lógico: 4)
+[+ 2.481 s] [R&A] Nodo 1 solicita SC (Tiempo lógico: 7)
+[+ 2.482 s] [R&A] Nodo 0 difiere REPLY a Nodo 1: (4,0) < (7,1)
+[+ 3.250 s] [R&A] NODO 2 SALIENDO de la Sección Crítica.
+[+ 3.251 s] [R&A] NODO 0 ENTRANDO a la Sección Crítica...
+[+ 4.165 s] [R&A] Nodo 2 solicita SC (Tiempo lógico: 10)
+[+ 4.165 s] [R&A] Nodo 1 difiere REPLY a Nodo 2: (7,1) < (10,2)
+[+ 4.659 s] [R&A] NODO 0 SALIENDO de la Sección Crítica.
+[+ 4.659 s] [R&A] NODO 1 ENTRANDO a la Sección Crítica...
+[+ 6.007 s] [R&A] NODO 1 SALIENDO de la Sección Crítica.
+[+ 6.007 s] [R&A] NODO 2 ENTRANDO a la Sección Crítica...
+[+ 6.491 s] [R&A] Nodo 0 solicita SC (Tiempo lógico: 13)
+[+ 6.696 s] [R&A] NODO 2 SALIENDO de la Sección Crítica.
+[+ 6.696 s] [R&A] NODO 0 ENTRANDO a la Sección Crítica...
+[+ 7.424 s] [R&A] NODO 0 SALIENDO de la Sección Crítica.
+[+ 7.958 s] [R&A] Nodo 1 solicita SC (Tiempo lógico: 16)
+[+ 7.959 s] [R&A] NODO 1 ENTRANDO a la Sección Crítica...
+[+ 8.547 s] [R&A] NODO 1 SALIENDO de la Sección Crítica.
+
+--- Ricart y Agrawala: 6 entradas a la SC, 24 mensajes (4.00 por entrada), violaciones de exclusion mutua: 0
