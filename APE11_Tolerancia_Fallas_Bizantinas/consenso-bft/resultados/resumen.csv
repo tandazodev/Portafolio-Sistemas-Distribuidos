@@ -1,0 +1,15 @@
+n,f,cumple_3f1,votos,simple_pct,bft_pct,bizantinos_detectados_pct,honestos_senalados_por_ronda,mensajes_ronda
+4,0,si,unanimes,100,100,-,0.00,42
+4,1,si,unanimes,100,100,100,0.98,42
+4,2,no,unanimes,46,30,83,0.72,42
+4,0,si,divididos,100,100,-,0.00,42
+4,1,si,divididos,0,100,100,1.02,42
+4,2,no,divididos,58,64,83,0.72,42
+7,0,si,unanimes,100,100,-,0.00,1104
+7,1,si,unanimes,100,100,100,2.58,1104
+7,2,si,unanimes,100,100,98,2.90,1104
+7,3,no,unanimes,100,52,98,2.68,1104
+7,0,si,divididos,100,100,-,0.00,1104
+7,1,si,divididos,0,100,100,2.22,1104
+7,2,si,divididos,24,100,98,2.94,1104
+7,3,no,divididos,14,64,98,2.68,1104

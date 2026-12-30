@@ -1,0 +1,70 @@
+===== PARTE 1: coordinador elegido con Bully =====
+Arranque del sistema:  inicia N1 (ingesta) | mensajes {ELECCION=6, OK=6, COORDINADOR=3} | coordinador: N4 (usuarios)
+Cae N4:                inicia N2 (clasificacion) | mensajes {ELECCION=3, OK=1, COORDINADOR=3} | coordinador: N3 (busqueda)
+N4 vuelve:             inicia N4 (usuarios) | mensajes {COORDINADOR=3} | coordinador: N4 (usuarios)
+
+===== PARTE 2: consenso sin nodos bizantinos (N = 4) =====
+Ronda 1: Aprobar Transacción #1
+   N1 vota SI | recibidos (N1..N4): SI SI SI SI  | decision simple: SI | decision BFT: SI
+   N2 vota SI | recibidos (N1..N4): SI SI SI SI  | decision simple: SI | decision BFT: SI
+   N3 vota SI | recibidos (N1..N4): SI SI SI SI  | decision simple: SI | decision BFT: SI
+   N4 vota SI | recibidos (N1..N4): SI SI SI SI  | decision simple: SI | decision BFT: SI
+   Decision final (coordinador N4, BFT): SI | consenso correcto: simple si, BFT si | sospechosos: [] | mensajes: 42
+
+===== PARTE 3: dos nodos bizantinos, N1* y N2* (N = 4) =====
+Ronda 1: Aprobar Transacción #1
+   N3 vota SI | recibidos (N1..N4): NO NO SI SI  | decision simple: NO | decision BFT: NO
+   N4 vota SI | recibidos (N1..N4): SI SI SI SI  | decision simple: SI | decision BFT: SI
+   Decision final (coordinador N4, BFT): SI | consenso correcto: simple no, BFT no | sospechosos: [1, 2, 3] | mensajes: 42
+Ronda 2: Aprobar Transacción #2
+   N3 vota SI | recibidos (N1..N4): SI NO SI SI  | decision simple: SI | decision BFT: NO
+   N4 vota SI | recibidos (N1..N4): NO SI SI SI  | decision simple: SI | decision BFT: NO
+   Decision final (coordinador N4, BFT): NO | consenso correcto: simple si, BFT no | sospechosos: [1, 2] | mensajes: 42
+Ronda 3: Aprobar Transacción #3
+   N3 vota SI | recibidos (N1..N4): NO NO SI SI  | decision simple: NO | decision BFT: SI
+   N4 vota SI | recibidos (N1..N4): SI SI SI SI  | decision simple: SI | decision BFT: SI
+   Decision final (coordinador N4, BFT): SI | consenso correcto: simple no, BFT si | sospechosos: [1, 2] | mensajes: 42
+Ronda 4: Aprobar Transacción #4
+   N3 vota SI | recibidos (N1..N4): SI SI SI SI  | decision simple: SI | decision BFT: SI
+   N4 vota SI | recibidos (N1..N4): NO SI SI SI  | decision simple: SI | decision BFT: NO
+   Decision final (coordinador N4, BFT): NO | consenso correcto: simple si, BFT no | sospechosos: [1, 3] | mensajes: 42
+Ronda 5: Aprobar Transacción #5
+   N3 vota SI | recibidos (N1..N4): SI NO SI SI  | decision simple: SI | decision BFT: NO
+   N4 vota SI | recibidos (N1..N4): NO NO SI SI  | decision simple: NO | decision BFT: NO
+   Decision final (coordinador N4, BFT): NO | consenso correcto: simple no, BFT no | sospechosos: [1, 3] | mensajes: 42
+
+===== PARTE 3b: un bizantino, N1*, y votos honestos divididos (N = 4) =====
+Ronda 1: Aprobar Transacción #1
+   N2 vota SI | recibidos (N1..N4): NO SI NO SI  | decision simple: NO | decision BFT: NO
+   N3 vota NO | recibidos (N1..N4): NO SI NO SI  | decision simple: NO | decision BFT: NO
+   N4 vota SI | recibidos (N1..N4): SI SI NO SI  | decision simple: SI | decision BFT: NO
+   Decision final (coordinador N4, BFT): NO | consenso correcto: simple no, BFT si | sospechosos: [1] | mensajes: 42
+Ronda 2: Aprobar Transacción #2
+   N2 vota SI | recibidos (N1..N4): SI SI NO SI  | decision simple: SI | decision BFT: SI
+   N3 vota NO | recibidos (N1..N4): SI SI NO SI  | decision simple: SI | decision BFT: SI
+   N4 vota SI | recibidos (N1..N4): NO SI NO SI  | decision simple: NO | decision BFT: SI
+   Decision final (coordinador N4, BFT): SI | consenso correcto: simple no, BFT si | sospechosos: [1, 2, 3] | mensajes: 42
+Ronda 3: Aprobar Transacción #3
+   N2 vota SI | recibidos (N1..N4): NO SI NO SI  | decision simple: NO | decision BFT: NO
+   N3 vota NO | recibidos (N1..N4): SI SI NO SI  | decision simple: SI | decision BFT: NO
+   N4 vota SI | recibidos (N1..N4): NO SI NO SI  | decision simple: NO | decision BFT: NO
+   Decision final (coordinador N4, BFT): NO | consenso correcto: simple no, BFT si | sospechosos: [1] | mensajes: 42
+
+===== PARTE 4: 50 rondas por escenario (semilla 11) =====
+ N  f N>=3f+1 votos      simple %  BFT % detectados%  falsos/ron msj/ronda
+ 4  0      si unanimes        100    100           -        0.00        42
+ 4  1      si unanimes        100    100         100        0.98        42
+ 4  2      no unanimes         46     30          83        0.72        42
+ 4  0      si divididos       100    100           -        0.00        42
+ 4  1      si divididos         0    100         100        1.02        42
+ 4  2      no divididos        58     64          83        0.72        42
+ 7  0      si unanimes        100    100           -        0.00      1104
+ 7  1      si unanimes        100    100         100        2.58      1104
+ 7  2      si unanimes        100    100          98        2.90      1104
+ 7  3      no unanimes        100     52          98        2.68      1104
+ 7  0      si divididos       100    100           -        0.00      1104
+ 7  1      si divididos         0    100         100        2.22      1104
+ 7  2      si divididos        24    100          98        2.94      1104
+ 7  3      no divididos        14     64          98        2.68      1104
+
+Cuando N >= 3f+1, la votacion BFT llego a consenso correcto en todas las rondas.
