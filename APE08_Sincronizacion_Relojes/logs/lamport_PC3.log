@@ -1,0 +1,7 @@
+[PC3] RECIBE m4.1 de PC4 L_msg=1 mi_L=0 -> max+1=2
+[PC3] ENVIA  m3.1 a PC5 L=3 'hola'
+[PC3] ENVIA  m3.2 a PC2 L=4 'listo?'
+[PC3] ENVIA  m3.3 a PC1 L=5 'hola'
+[PC3] RECIBE m1.2 de PC1 L_msg=4 mi_L=5 -> max+1=6
+[PC3] RECIBE m2.1 de PC2 L_msg=8 mi_L=6 -> max+1=9
+[PC3] RECIBE m5.2 de PC5 L_msg=7 mi_L=9 -> max+1=10

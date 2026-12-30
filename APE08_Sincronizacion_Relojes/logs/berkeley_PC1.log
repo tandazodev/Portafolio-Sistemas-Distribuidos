@@ -1,0 +1,11 @@
+[PC1] solicitud de hora enviada a PC2-PC5
+[PC1] PC2 responde 19:35:06.500922 RTT=6.052 ms diferencia=+300.000052 s
+[PC1] PC3 responde 19:25:06.503500 RTT=9.415 ms diferencia=-299.999847 s
+[PC1] PC4 responde 19:32:06.506092 RTT=13.614 ms diferencia=+120.000185 s
+[PC1] PC5 responde 19:29:06.560527 RTT=121.975 ms diferencia=-59.999875 s
+[PC1] PC1: ajusta tu reloj sumando +12.000103 s
+[PC1] PC2: ajusta tu reloj sumando -287.999949 s
+[PC1] PC3: ajusta tu reloj sumando +311.999950 s
+[PC1] PC4: ajusta tu reloj sumando -108.000082 s
+[PC1] PC5: ajusta tu reloj sumando +71.999978 s
+[PC1] promedio=+12.000103 s; hora nueva 19:30:18.623477

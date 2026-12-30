@@ -1,0 +1,7 @@
+{"pc": 3, "t_real": 1798331413.7351325, "evento": "recepcion", "id": "m4.1", "de": 4, "L_msg": 1, "antes": 0, "L": 2}
+{"pc": 3, "t_real": 1798331413.7507133, "evento": "envio", "id": "m3.1", "destino": 5, "L": 3}
+{"pc": 3, "t_real": 1798331414.1597607, "evento": "envio", "id": "m3.2", "destino": 2, "L": 4}
+{"pc": 3, "t_real": 1798331414.2567267, "evento": "envio", "id": "m3.3", "destino": 1, "L": 5}
+{"pc": 3, "t_real": 1798331414.2621021, "evento": "recepcion", "id": "m1.2", "de": 1, "L_msg": 4, "antes": 5, "L": 6}
+{"pc": 3, "t_real": 1798331414.3235917, "evento": "recepcion", "id": "m2.1", "de": 2, "L_msg": 8, "antes": 6, "L": 9}
+{"pc": 3, "t_real": 1798331414.4187517, "evento": "recepcion", "id": "m5.2", "de": 5, "L_msg": 7, "antes": 9, "L": 10}

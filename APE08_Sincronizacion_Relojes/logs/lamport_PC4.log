@@ -1,0 +1,5 @@
+[PC4] ENVIA  m4.1 a PC3 L=1 'nos vemos'
+[PC4] ENVIA  m4.2 a PC1 L=2 'ok'
+[PC4] ENVIA  m4.3 a PC2 L=3 'revisa el log'
+[PC4] RECIBE m1.3 de PC1 L_msg=7 mi_L=3 -> max+1=8
+[PC4] RECIBE m2.3 de PC2 L_msg=11 mi_L=8 -> max+1=12
