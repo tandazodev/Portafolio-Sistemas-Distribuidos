@@ -1,0 +1,144 @@
+
+========== Falla de P5 (procedimiento de la guia) ==========
+Coordinador inicial: P5. P5 falla y P2 lo detecta.
+[t=   0 ms] P2 inicia una eleccion
+[t=   0 ms] ELECTION    P2 -> P3
+[t=   0 ms] ELECTION    P2 -> P4
+[t=   0 ms] ELECTION    P2 -> P5
+[t=  10 ms] OK          P3 -> P2
+[t=  10 ms] OK          P4 -> P2
+[t=  10 ms] P4 inicia una eleccion
+[t=  10 ms] ELECTION    P4 -> P5
+[t=  10 ms]             (P5 esta caido, no responde)
+[t=  20 ms]             (P5 esta caido, no responde)
+[t=  60 ms] P4 no recibio OK: se proclama COORDINADOR
+[t=  60 ms] COORDINATOR P4 -> P1
+[t=  60 ms] COORDINATOR P4 -> P2
+[t=  60 ms] COORDINATOR P4 -> P3
+[t=  60 ms] COORDINATOR P4 -> P5
+[t=  70 ms]             (P5 esta caido, no responde)
+-- Estado final:
+   P1: ACTIVO (coordinador: P4)
+   P2: ACTIVO (coordinador: P4)
+   P3: ACTIVO (coordinador: P4)
+   P4: ACTIVO - COORDINADOR
+   P5: INACTIVO
+-- Nuevo coordinador: P4 | Mensajes: 10 (ELECTION 4, OK 2, COORDINATOR 4) | Convergencia: 70 ms simulados
+
+========== Falla de P5 (Bully completo) ==========
+Coordinador inicial: P5. P5 falla y P2 lo detecta.
+[t=   0 ms] P2 inicia una eleccion
+[t=   0 ms] ELECTION    P2 -> P3
+[t=   0 ms] ELECTION    P2 -> P4
+[t=   0 ms] ELECTION    P2 -> P5
+[t=  10 ms] OK          P3 -> P2
+[t=  10 ms] P3 inicia una eleccion
+[t=  10 ms] ELECTION    P3 -> P4
+[t=  10 ms] ELECTION    P3 -> P5
+[t=  10 ms] OK          P4 -> P2
+[t=  10 ms] P4 inicia una eleccion
+[t=  10 ms] ELECTION    P4 -> P5
+[t=  10 ms]             (P5 esta caido, no responde)
+[t=  20 ms] OK          P4 -> P3
+[t=  20 ms]             (P5 esta caido, no responde)
+[t=  20 ms]             (P5 esta caido, no responde)
+[t=  60 ms] P4 no recibio OK: se proclama COORDINADOR
+[t=  60 ms] COORDINATOR P4 -> P1
+[t=  60 ms] COORDINATOR P4 -> P2
+[t=  60 ms] COORDINATOR P4 -> P3
+[t=  60 ms] COORDINATOR P4 -> P5
+[t=  70 ms]             (P5 esta caido, no responde)
+-- Estado final:
+   P1: ACTIVO (coordinador: P4)
+   P2: ACTIVO (coordinador: P4)
+   P3: ACTIVO (coordinador: P4)
+   P4: ACTIVO - COORDINADOR
+   P5: INACTIVO
+-- Nuevo coordinador: P4 | Mensajes: 13 (ELECTION 6, OK 3, COORDINATOR 4) | Convergencia: 70 ms simulados
+
+========== Falla simultanea de P5 y P4 ==========
+[t=   0 ms] P1 inicia una eleccion
+[t=   0 ms] ELECTION    P1 -> P2
+[t=   0 ms] ELECTION    P1 -> P3
+[t=   0 ms] ELECTION    P1 -> P4
+[t=   0 ms] ELECTION    P1 -> P5
+[t=  10 ms] OK          P2 -> P1
+[t=  10 ms] P2 inicia una eleccion
+[t=  10 ms] ELECTION    P2 -> P3
+[t=  10 ms] ELECTION    P2 -> P4
+[t=  10 ms] ELECTION    P2 -> P5
+[t=  10 ms] OK          P3 -> P1
+[t=  10 ms] P3 inicia una eleccion
+[t=  10 ms] ELECTION    P3 -> P4
+[t=  10 ms] ELECTION    P3 -> P5
+[t=  10 ms]             (P4 esta caido, no responde)
+[t=  10 ms]             (P5 esta caido, no responde)
+[t=  20 ms] OK          P3 -> P2
+[t=  20 ms]             (P4 esta caido, no responde)
+[t=  20 ms]             (P5 esta caido, no responde)
+[t=  20 ms]             (P4 esta caido, no responde)
+[t=  20 ms]             (P5 esta caido, no responde)
+[t=  60 ms] P3 no recibio OK: se proclama COORDINADOR
+[t=  60 ms] COORDINATOR P3 -> P1
+[t=  60 ms] COORDINATOR P3 -> P2
+[t=  60 ms] COORDINATOR P3 -> P4
+[t=  60 ms] COORDINATOR P3 -> P5
+[t=  70 ms]             (P4 esta caido, no responde)
+[t=  70 ms]             (P5 esta caido, no responde)
+-- Estado final:
+   P1: ACTIVO (coordinador: P3)
+   P2: ACTIVO (coordinador: P3)
+   P3: ACTIVO - COORDINADOR
+   P4: INACTIVO
+   P5: INACTIVO
+-- Nuevo coordinador: P3 | Mensajes: 16 (ELECTION 9, OK 3, COORDINATOR 4) | Convergencia: 70 ms simulados
+
+========== P5 se recupera y retoma el puesto ==========
+(primero, eleccion sin P5)
+[t=   0 ms] P2 inicia una eleccion
+[t=   0 ms] ELECTION    P2 -> P3
+[t=   0 ms] ELECTION    P2 -> P4
+[t=   0 ms] ELECTION    P2 -> P5
+[t=  10 ms] OK          P3 -> P2
+[t=  10 ms] P3 inicia una eleccion
+[t=  10 ms] ELECTION    P3 -> P4
+[t=  10 ms] ELECTION    P3 -> P5
+[t=  10 ms] OK          P4 -> P2
+[t=  10 ms] P4 inicia una eleccion
+[t=  10 ms] ELECTION    P4 -> P5
+[t=  10 ms]             (P5 esta caido, no responde)
+[t=  20 ms] OK          P4 -> P3
+[t=  20 ms]             (P5 esta caido, no responde)
+[t=  20 ms]             (P5 esta caido, no responde)
+[t=  60 ms] P4 no recibio OK: se proclama COORDINADOR
+[t=  60 ms] COORDINATOR P4 -> P1
+[t=  60 ms] COORDINATOR P4 -> P2
+[t=  60 ms] COORDINATOR P4 -> P3
+[t=  60 ms] COORDINATOR P4 -> P5
+[t=  70 ms]             (P5 esta caido, no responde)
+(vuelve P5)
+[t=   0 ms] P5 inicia una eleccion
+[t=  50 ms] P5 no recibio OK: se proclama COORDINADOR
+[t=  50 ms] COORDINATOR P5 -> P1
+[t=  50 ms] COORDINATOR P5 -> P2
+[t=  50 ms] COORDINATOR P5 -> P3
+[t=  50 ms] COORDINATOR P5 -> P4
+-- Estado final:
+   P1: ACTIVO (coordinador: P5)
+   P2: ACTIVO (coordinador: P5)
+   P3: ACTIVO (coordinador: P5)
+   P4: ACTIVO (coordinador: P5)
+   P5: ACTIVO - COORDINADOR
+-- Nuevo coordinador: P5 | Mensajes: 4 (ELECTION 0, OK 0, COORDINATOR 4) | Convergencia: 60 ms simulados
+
+========== Comparacion con distinta cantidad de procesos ==========
+(cae el de mayor ID; latencia 10 ms, espera 50 ms)
+   N | guia, det. P2 |   completo, P2 |  peor caso, P1 |  convergencia ms
+   3 |             3 |              3 |              6 |               70
+   5 |            10 |             13 |             20 |               70
+   7 |            16 |             31 |             42 |               70
+  10 |            25 |             73 |             90 |               70
+  20 |            55 |            343 |            380 |               70
+  50 |           145 |           2353 |           2450 |               70
+
+Todas las elecciones fueron correctas.
