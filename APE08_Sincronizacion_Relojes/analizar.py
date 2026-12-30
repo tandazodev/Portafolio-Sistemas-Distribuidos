@@ -2,9 +2,9 @@
 import json
 import statistics as st
 import subprocess
-from comun import PUERTOS
+from comun import PUERTOS, programa
 
-TSHARK = r"C:\Program Files\Wireshark\tshark.exe"
+TSHARK = programa("tshark")
 
 
 def paquetes(alg):

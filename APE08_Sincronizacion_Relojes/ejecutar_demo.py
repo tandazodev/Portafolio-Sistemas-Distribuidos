@@ -4,9 +4,9 @@ import os
 import subprocess
 import sys
 import time
-from comun import PUERTOS
+from comun import LOOPBACK, PUERTOS, programa
 
-DUMPCAP = r"C:\Program Files\Wireshark\dumpcap.exe"
+DUMPCAP = programa("dumpcap")
 DESFASES = {
     "cristian": {1: 0, 2: -300, 3: 120, 4: -45, 5: 600},
     "berkeley": {1: 0, 2: 300, 3: -300, 4: 120, 5: -60},
@@ -19,7 +19,7 @@ def correr(alg):
     os.makedirs("logs", exist_ok=True)
     total = DURACION[alg]
     cap = subprocess.Popen(
-        [DUMPCAP, "-q", "-i", r"\Device\NPF_Loopback", "-f", f"port {PUERTOS[alg]}",
+        [DUMPCAP, "-q", "-i", LOOPBACK, "-f", f"port {PUERTOS[alg]}",
          "-a", f"duration:{int(total + 5)}", "-F", "pcap", "-w", f"capturas/{alg}.pcap"],
         stderr=subprocess.DEVNULL)
     time.sleep(2)                       # dumpcap debe estar escuchando
@@ -35,7 +35,9 @@ def correr(alg):
         with open(f"logs/{alg}_PC{n}.log", "w", encoding="utf-8") as salida:
             procs.append(subprocess.Popen(orden, stdout=salida, stderr=subprocess.STDOUT))
     codigos = [p.wait() for p in procs]
-    cap.wait()
+    if cap.wait() != 0:
+        print(f"{alg}: la captura fallo; en Linux, el usuario debe estar en el grupo wireshark")
+        return False
     print(f"{alg}: codigos de salida {codigos}, captura en capturas/{alg}.pcap")
     return not any(codigos)
 

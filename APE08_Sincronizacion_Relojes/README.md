@@ -6,6 +6,12 @@ Informe: [`APE08_Informe_Ariel_Tandazo.pdf`](APE08_Informe_Ariel_Tandazo.pdf) ·
 
 Python 3.10+ (solo biblioteca estandar) y Wireshark (dumpcap/tshark).
 
+En Ubuntu, instalar tshark y permitir la captura sin root (después hay que cerrar sesión y volver a entrar):
+
+    sudo apt install tshark
+    sudo dpkg-reconfigure wireshark-common   # responder "Sí"
+    sudo usermod -aG wireshark $USER
+
 ## Demo en una sola PC (5 procesos, 127.0.0.10 a 127.0.0.14)
     python ejecutar_demo.py      # ejecuta y captura; sobrescribe logs/ y capturas/
     python analizar.py           # calcula resultados.json

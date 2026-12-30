@@ -2,7 +2,9 @@
 import argparse
 import json
 import os
+import shutil
 import socket
+import sys
 import time
 
 # Perfil "local": 5 procesos en una sola PC, cada uno con su IP de loopback.
@@ -13,6 +15,20 @@ REDES = {
 }
 PUERTOS = {"cristian": 15001, "berkeley": 15002, "lamport": 15003,
            "vectores": 15004, "latencia": 15005}
+
+
+# Interfaz de loopback segun el sistema operativo
+LOOPBACK = {"win32": r"\Device\NPF_Loopback", "darwin": "lo0"}.get(sys.platform, "lo")
+
+
+def programa(nombre):
+    """Ruta de una herramienta de Wireshark (dumpcap, tshark)."""
+    ruta = shutil.which(nombre)
+    if ruta is None and sys.platform == "win32":
+        ruta = rf"C:\Program Files\Wireshark\{nombre}.exe"
+    if ruta is None or not os.path.exists(ruta):
+        sys.exit(f"No se encontro {nombre}. En Ubuntu: sudo apt install tshark")
+    return ruta
 
 
 class RelojVirtual:
