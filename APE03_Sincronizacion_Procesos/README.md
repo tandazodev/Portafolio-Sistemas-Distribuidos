@@ -57,7 +57,7 @@ Cada ejercicio es independiente y tiene su propio README. Los backends comparten
 |:--|:--|:--|:--:|
 | [1. Estacionamiento](ejercicio1) | `mvn spring-boot:run` (8080) | `npm install`, `npm run dev` | 17 |
 | [2. Cajero automático](ejercicio2) | `mvn spring-boot:run` (8080) | `npm install`, `npm run dev` | 21 |
-| [3. Fábrica de ensamblaje](ejercicio3) | Dos servicios con `mvn spring-boot:run` (8080 y 8081) | Flask, `python app.py` (5000) | 21 |
+| [3. Fábrica de ensamblaje](ejercicio3) | Dos servicios con `mvn spring-boot:run` (8080 y 8081) | Flask, `python app.py` (5000) | 17 |
 | [4. Cruce de vehículos](ejercicio4) | `./gradlew bootRun` (8080) | `npm install`, `npm run dev` | 17 |
 | [5. Centro de impresión](ejercicio5) | `mvn spring-boot:run` (8081) | `npm install`, `npm run dev` (5174) | 17 |
 
