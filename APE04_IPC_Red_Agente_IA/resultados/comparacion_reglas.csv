@@ -1,0 +1,5 @@
+carga,estrategia,pedidos,asignados,terminados,respuesta_media_s,respuesta_max_s,decision_media_ms,distribucion,decisiones_respaldo
+baja,cercania,15,15,15,0.835,1.204,0.012,"{'W1': 10, 'W2': 3, 'W3': 2}",0
+baja,costo,15,15,15,0.854,1.355,0.012,"{'W1': 8, 'W2': 5, 'W3': 2}",0
+alta,cercania,15,15,15,2.875,6.917,0.012,"{'W1': 10, 'W2': 3, 'W3': 2}",0
+alta,costo,15,15,15,2.23,4.069,0.011,"{'W1': 5, 'W2': 5, 'W3': 5}",0

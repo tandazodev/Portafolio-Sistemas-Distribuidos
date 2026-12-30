@@ -1,0 +1,5 @@
+carga  estrategia  media s   max s  decision ms  distribucion
+baja   cercania       0.83    1.20         0.01  {'W1': 10, 'W2': 3, 'W3': 2}
+baja   costo          0.85    1.35         0.01  {'W1': 8, 'W2': 5, 'W3': 2}
+alta   cercania       2.87    6.92         0.01  {'W1': 10, 'W2': 3, 'W3': 2}
+alta   costo          2.23    4.07         0.01  {'W1': 5, 'W2': 5, 'W3': 5}
