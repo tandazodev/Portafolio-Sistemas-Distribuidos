@@ -55,8 +55,8 @@ En Windows, si `python` abre la Microsoft Store, usa `py` en su lugar.
 
 ## Organización
 
-Cada carpeta tiene un `README.md` con la descripción y los pasos de ejecución. Salvo el 5 y el 6, también incluye el informe en PDF. Los APE 2, 4, 9, 10 y 11 guardan salidas reales de consola en `evidencias/` o `resultados/`; el 8, en `logs/` y `capturas/`.
+Cada carpeta tiene un `README.md` con la descripción y los pasos de ejecución. También incluye el informe en PDF. Los APE 2, 4, 9, 10 y 11 guardan salidas reales de consola en `evidencias/` o `resultados/`; el 5 incluye capturas de pantalla en `evidencias/` y el 8, `logs/` y `capturas/`.
 
 ## Uso de IA
 
-Este repositorio se organizó con la asistencia de Claude Code (Anthropic), que también se usó para elaborar o completar los APE 1, 2, 4, 7, 9, 10 y 11. Los detalles están en el informe o el README de cada uno.
+Este repositorio se organizó con la asistencia de Claude Code (Anthropic), que también se usó para elaborar o completar los APE 1, 2, 4, 5, 6, 7, 9, 10 y 11. Los detalles están en el informe o el README de cada uno.

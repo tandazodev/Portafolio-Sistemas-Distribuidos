@@ -2,6 +2,8 @@
 
 Aplicación Spring Boot que consume las colas de RabbitMQ del [APE 05](../APE05_MQTT_RabbitMQ), guarda los datos y los expone en una API REST.
 
+Informe del grupo: [`APE06_Informe_Grupal.pdf`](APE06_Informe_Grupal.pdf) · Preguntas y conclusiones: [`INFORME.pdf`](INFORME.pdf) ([fuente](INFORME.md))
+
 **Grupo:** Marco Castillo, Viviana Córdova, Isauro Rivera y Ariel Tandazo
 Repositorio original: [Ape6_SistemasDistribuidos_Unidad1](https://github.com/tandazodev/Ape6_SistemasDistribuidos_Unidad1)
 
