@@ -2,6 +2,8 @@
 
 Capa IoT de un sistema que monitorea una flota de reparto. Tres vehículos simulados envían GPS, temperatura y combustible por MQTT; los datos se guardan en SQLite y un puente reenvía el GPS y las alertas a RabbitMQ.
 
+Informe: [`INFORME.pdf`](INFORME.pdf) ([fuente](INFORME.md)) · Capturas: [`evidencias/`](evidencias)
+
 **Grupo:** Marco Castillo, Viviana Córdova, Isauro Rivera y Ariel Tandazo
 Repositorio original: [Ape6_SistemasDistribuidos_Unidad1](https://github.com/tandazodev/Ape6_SistemasDistribuidos_Unidad1)
 
@@ -15,7 +17,7 @@ flowchart LR
 
 - **Topics:** `flota/{vehiculo_id}/{gps|temperatura|combustible}`
 - **Alertas:** temperatura mayor que 4 °C o combustible menor que 20 %
-- **Colas:** `cola.gps.telemetria`, `cola.alertas.temperatura`, `cola.combustible.nivel` y `cola.notificaciones`
+- **Colas:** `cola.gps.telemetria`, `cola.alertas.temperatura` y `cola.combustible.nivel`
 
 ## Ejecución
 
