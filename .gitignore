@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+out/
+target/
+*.class
+.idea/
+.vscode/
+.env
+# Archivos de comunicacion del APE 2: se crean al ejecutar
+APE02_Cliente_Servidor_Archivos/comunicacion/*
+!APE02_Cliente_Servidor_Archivos/comunicacion/.gitkeep
